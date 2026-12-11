@@ -70,7 +70,7 @@ Download from Terminal to avoid the [quarantine flag](https://developer.apple.co
 downloads can carry.
 
 ```sh
-tag=v1.0.21
+tag=v1.0.22
 arch="$(uname -m)"
 case "$arch" in
     x86_64) arch=amd64 ;;
@@ -84,7 +84,7 @@ curl -fL -o binos "$release_url/binos_${tag}_macos_${arch}" &&
 # Install: Linux
 
 ```sh
-tag=v1.0.21
+tag=v1.0.22
 arch="$(uname -m)"
 case "$arch" in
     x86_64) arch=amd64 ;;
@@ -228,5 +228,5 @@ You can use the [GitHub CLI](https://cli.github.com/) to check the installed bin
 release. Ensure the tag matches your version (`binos version`).
 
 ```sh
-gh release verify-asset "${tag:-v1.0.21}" /usr/local/bin/binos --repo emadda/binos
+gh release verify-asset "${tag:-v1.0.22}" /usr/local/bin/binos --repo emadda/binos
 ```
