@@ -1,5 +1,7 @@
 # ⚯ Binos
 
+[binos.enzom.dev](https://binos.enzom.dev)
+
 Read and write SQLite database files wherever they are in the world.
 
 Binos (short for binoculars) is a lightweight web based GUI that leverages browser native tabs and makes every database, table and query URL addressable.
